@@ -10,7 +10,7 @@
 
 # 🚀 About Me
 
-Hi, I'm **Faij Waris**, a passionate **Backend Developer** focused on building scalable, secure, and real-world web applications.
+Hi, I'm a passionate **Backend Developer** focused on building scalable, secure, and real-world web applications.
 
 I specialize in designing and developing **robust backend systems** using **Node.js, Express.js, and MongoDB**, with a strong focus on clean architecture, API design, and performance optimization.
 
@@ -79,9 +79,7 @@ I believe in writing **clean, maintainable, and production-ready code**, and con
 # 🏆 GitHub Achievements
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Faijwaris&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
+  <img src="https://github-profile-trophy.vercel.app/?username=Faijwaris"/>
 </p>
 
 ---
