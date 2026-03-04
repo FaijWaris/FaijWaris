@@ -7,38 +7,26 @@
 
 ---
 
+
 # 🚀 About Me
 
-🔭 I’m currently working on  
-Building **real-world backend projects** using **Node.js, Express, MongoDB, and REST APIs** to strengthen my backend architecture and problem-solving skills.
+Hi, I'm **Faij Waris**, a passionate **Backend Developer** focused on building scalable, secure, and real-world web applications.
 
-🤝 I’m looking to collaborate on  
-Open-source **backend projects**, authentication systems, API development, and database-driven applications.
+I specialize in designing and developing **robust backend systems** using **Node.js, Express.js, and MongoDB**, with a strong focus on clean architecture, API design, and performance optimization.
 
-🧠 I’m looking for help with  
-**System Design**, backend scalability, and writing **production-ready APIs**.
+💡 I enjoy solving complex problems and building the logic that powers applications behind the scenes.
 
-🌱 I’m currently learning  
-Advanced Backend Development including:
+Currently, I am focused on improving my skills in:
 
-- JWT Authentication  
-- Secure REST APIs  
-- Database Optimization  
-- DSA for problem solving  
+- **Backend Architecture & System Design**
+- **Secure Authentication Systems (JWT, Auth Flow)**
+- **Database Design & Optimization**
+- **Scalable REST API Development**
+- **Data Structures & Algorithms**
 
-💬 Ask me about  
+I believe in writing **clean, maintainable, and production-ready code**, and continuously learning modern backend technologies.
 
-- Node.js  
-- Express.js  
-- MongoDB  
-- REST APIs  
-- JavaScript Backend  
-
-⚡ Fun fact  
-
-> I enjoy building **backend logic more than frontend UI** — I love making things work behind the scenes 🚀
-
----
+⚡ **Goal:** To become a highly skilled backend engineer capable of building scalable systems used by thousands of users.
 
 # 🌐 Connect With Me
 
@@ -56,7 +44,7 @@ Advanced Backend Development including:
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
-<a href="mailto:faijwaris692@gmail.com">
+<a href="mailto:faijwarisofficial@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
