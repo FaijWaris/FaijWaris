@@ -1,21 +1,120 @@
+<h1 align="center">Hi 👋, I'm Faij Waris</h1>
+<h3 align="center">Backend Developer | Node.js | Express | MongoDB | API Builder</h3>
 
-🔭 I’m currently working on<br>Building backend projects using Node.js, Express, MongoDB, and REST APIs to strengthen my real-world backend skills.<br><br>🤝 I’m looking to collaborate on<br>Open-source backend projects, API development, authentication systems, and database-driven applications.<br><br>🧠 I’m looking for help with<br>System design basics, backend scalability, and best practices for writing clean, production-ready APIs.<br><br>🌱 I’m currently learning<br>Advanced Backend Development, including authentication (JWT), databases, API security, and DSA for problem-solving.<br><br>💬 Ask me about<br>Backend development, Node.js, Express, MongoDB, REST APIs, and JavaScript fundamentals.<br><br>⚡ Fun fact<br>I enjoy building backend logic more than frontend UI — I love making things work behind the scenes 🚀
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tech_faij) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Faij Waris) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:faijwaris692@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Faijwaris&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Faijwaris&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Faijwaris&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&size=25&center=true&vCenter=true&width=600&lines=Backend+Developer;Node.js+%7C+Express+%7C+MongoDB;REST+API+Developer;Learning+System+Design+%26+Scalable+Backend;Building+Real+World+Projects" />
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Faijwaris&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 🚀 About Me
+
+🔭 I’m currently working on  
+Building **real-world backend projects** using **Node.js, Express, MongoDB, and REST APIs** to strengthen my backend architecture and problem-solving skills.
+
+🤝 I’m looking to collaborate on  
+Open-source **backend projects**, authentication systems, API development, and database-driven applications.
+
+🧠 I’m looking for help with  
+**System Design**, backend scalability, and writing **production-ready APIs**.
+
+🌱 I’m currently learning  
+Advanced Backend Development including:
+
+- JWT Authentication  
+- Secure REST APIs  
+- Database Optimization  
+- DSA for problem solving  
+
+💬 Ask me about  
+
+- Node.js  
+- Express.js  
+- MongoDB  
+- REST APIs  
+- JavaScript Backend  
+
+⚡ Fun fact  
+
+> I enjoy building **backend logic more than frontend UI** — I love making things work behind the scenes 🚀
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://my-portfolio-c92c5.web.app/">
+<img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=firefox&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/faij-waris-a65686316/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/grindwithfaij/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="mailto:faijwaris692@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+# 💻 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,js,ts,python,html,css,git,github,postman,figma,arduino"/>
+
+</p>
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Faijwaris&show_icons=true&theme=tokyonight"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Faijwaris&theme=tokyonight"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Faijwaris&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Achievements
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Faijwaris&theme=tokyonight&no-frame=true&row=1&column=6"/>
+
+</p>
+
+---
+
+# 👀 Profile Views
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Faijwaris&label=Profile%20Views&color=blue&style=for-the-badge"/>
+
+</p>
+
+---
+
+# 🚀 Current Focus
+
+✔ Backend System Design  
+✔ Scalable REST APIs  
+✔ Authentication Systems  
+✔ Database Architecture  
+
+---
+
+⭐ From **Faij Waris**
